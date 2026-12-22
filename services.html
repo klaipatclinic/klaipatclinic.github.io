@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>บริการ | คลินิกใกล้แพทย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body data-page="services">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<!-- ================= HEADER ================= -->
+<header class="hero">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/figma/logo-header.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic – หน้าแรก"></a>
+    <a class="btn-book" href="contact.html">นัดหมายออนไลน์</a>
+    <button class="burger" type="button" aria-label="เมนู" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html" aria-current="page">บริการ</a>
+        <a href="doctors.html">ทีมแพทย์</a>
+        <a href="schedule.html">ตารางแพทย์</a>
+        <a href="contact.html">สาขาและติดต่อ</a>
+    </nav>
+    <p class="hero-logo"><img src="images/figma/logo-hero.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic"></p>
+    <div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="svc"><div class="in">
+    <h1>การให้บริการ</h1>
+    <div class="carousel">
+    <a class="scard is-left" href="services.html#service=women" data-key="service" data-val="women">
+      <div><h3>สุขภาพผู้หญิง</h3><p class="scard-en">Women's Health</p><p class="scard-desc">ดูแลปัญหาสุขภาพทางนรีเวช ประจำเดือนผิดปกติ การตรวจภายใน การคุมกำเนิด และสุขภาพผู้หญิงในแต่ละช่วงวัย</p></div>
+      <img src="images/figma/svc-women.jpg" alt="">
+    </a>
+    <a class="scard is-center" href="services.html#service=pregnancy" data-key="service" data-val="pregnancy" aria-current="true">
+      <div><h3>ฝากครรภ์และดูแลคุณแม่</h3><p class="scard-en">Pregnancy &amp; Antenatal Care</p><p class="scard-desc">ดูแลคุณแม่และลูกน้อยตั้งแต่เริ่มตั้งครรภ์ ติดตามสุขภาพครรภ์และให้คำปรึกษาเพื่อเตรียมความพร้อมก่อนคลอด</p></div>
+      <img src="images/figma/svc-pregnancy.jpg" alt="">
+    </a>
+    <a class="scard is-right" href="services.html#service=child" data-key="service" data-val="child">
+      <div><h3>สุขภาพเด็กและวัคซีน</h3><p class="scard-en">Child Health &amp; Vaccination</p><p class="scard-desc">ตรวจรักษาอาการเจ็บป่วยในเด็ก พร้อมให้คำแนะนำเรื่องวัคซีนพื้นฐานและวัคซีนเสริมตามช่วงวัย</p></div>
+      <img src="images/figma/svc-child.jpg" alt="">
+    </a>
+    </div>
+    <div class="dots svc-dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+</div></section>
+<section class="svc-details" aria-live="polite">
+  <article class="in svc-detail" data-show="service=women" hidden>
+    <div><h2>สุขภาพผู้หญิง</h2><p class="svc-lead">ดูแลปัญหาสุขภาพทางนรีเวช ประจำเดือนผิดปกติ การตรวจภายใน การคุมกำเนิด และสุขภาพผู้หญิงในแต่ละช่วงวัย</p>
+      <h3>ดูรายละเอียด</h3><ul><li>ตรวจภายใน</li><li>ปัญหาประจำเดือนผิดปกติ</li><li>การคุมกำเนิด</li></ul>
+      <h3>แพทย์ที่ดูแล</h3><p>พี่หมอเอ้, หมอแชมป์, หมอสตางค์</p>
+      <h3>วันและเวลาที่ให้บริการ</h3><p>สอบถามได้ทาง LINE หรือโทรศัพท์ก่อนเข้ารับบริการ</p></div>
+    <img src="images/figma/svc-women.jpg" alt="แพทย์หญิงให้คำปรึกษาผู้ป่วย">
+  </article>
+  <article class="in svc-detail" data-show="service=pregnancy">
+    <div><h2>ฝากครรภ์และดูแลคุณแม่</h2><p class="svc-lead">ดูแลคุณแม่และลูกน้อยตั้งแต่เริ่มตั้งครรภ์ ติดตามสุขภาพครรภ์และให้คำปรึกษาเพื่อเตรียมความพร้อมก่อนคลอด</p>
+      <h3>ดูรายละเอียด</h3><ul><li>ฝากครรภ์และติดตามสุขภาพครรภ์</li><li>ให้คำปรึกษาเตรียมความพร้อมก่อนคลอด</li></ul>
+      <h3>แพทย์ที่ดูแล</h3><p>พี่หมอเอ้, หมอแชมป์, หมอสตางค์</p>
+      <h3>วันและเวลาที่ให้บริการ</h3><p>สอบถามได้ทาง LINE หรือโทรศัพท์ก่อนเข้ารับบริการ</p></div>
+    <img src="images/figma/svc-pregnancy.jpg" alt="แพทย์ตรวจอัลตราซาวด์คุณแม่ตั้งครรภ์">
+  </article>
+  <article class="in svc-detail" data-show="service=child" hidden>
+    <div><h2>สุขภาพเด็กและวัคซีน</h2><p class="svc-lead">ตรวจรักษาอาการเจ็บป่วยในเด็ก พร้อมให้คำแนะนำเรื่องวัคซีนพื้นฐานและวัคซีนเสริมตามช่วงวัย</p>
+      <h3>ดูรายละเอียด</h3><ul><li>ตรวจรักษาอาการเจ็บป่วยในเด็ก</li><li>วัคซีนพื้นฐานและวัคซีนเสริม</li></ul>
+      <h3>แพทย์ที่ดูแล</h3><p>แพทย์ทุกท่าน — เลือกวันที่สะดวกได้จาก<a href="schedule.html">ตารางแพทย์</a></p>
+      <h3>วันและเวลาที่ให้บริการ</h3><p>สอบถามได้ทาง LINE หรือโทรศัพท์ก่อนเข้ารับบริการ</p></div>
+    <img src="images/figma/svc-child.jpg" alt="แพทย์ตรวจสุขภาพเด็ก">
+  </article>
+</section>
+
+<!-- ================= สาขา และการติดต่อ ================= -->
+<section class="branches">
+  <div class="in">
+    <h2>สาขา และการติดต่อ</h2>
+    <div class="branch-cols">
+      <div class="branch">
+        <h3>สาขาแมนฮัตตัน</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>55/49-50 ซอยเทพกุญชร 42 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>จันทร์–เสาร์ 17:00–20:00 น. · อาทิตย์ 09:00–12:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:029086201">02-908-6201</a></p>
+      </div>
+      <div class="branch">
+        <h3>สาขาคลองหลวง</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>105/12 ถ.บางขันธ์-หนองเสือ หมู่ 7 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>ทุกวัน 17:00–20:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:025164261">02-516-4261</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= CTA + FOOTER ================= -->
+<footer class="cta">
+  <div class="in">
+    <h2>มีเรื่องสุขภาพที่อยากปรึกษา?</h2>
+    <p class="cta-sub">ไม่แน่ใจว่าควรเริ่มต้นอย่างไร สามารถสอบถามข้อมูลบริการและ<br>นัดหมายกับเจ้าหน้าที่ของเราได้</p>
+    <p class="cta-tag">ใกล้แพทย์ เหมือนมีแพทย์อยู่ใกล้คุณ</p>
+    <div class="cta-btns">
+      <a class="btn btn-line " href="contact.html"><img src="images/figma/chat.svg" alt="">สอบถามและนัดหมายผ่าน LINE</a>
+      <a class="btn btn-call" href="contact.html"><img src="images/figma/phonew.svg" alt="">โทรสอบถามคลินิก</a>
+    </div>
+    <div class="foot">
+      <div><p class="foot-name">คลินิกเวชกรรมใกล้แพทย์ (Klaipat Clinic)</p><p class="foot-line">LINE: @klaipatclinic Facebook: คลินิกใกล้แพทย์ · โทร 099-198-9541</p></div>
+      <div class="foot-note"><p>ข้อมูลบนเว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำบริการและให้ความรู้ด้านสุขภาพทั่วไป ไม่สามารถใช้แทนการตรวจวินิจฉัยหรือคำแนะนำทางการแพทย์เฉพาะบุคคลได้</p><p>© 2569 คลินิกเวชกรรมใกล้แพทย์</p></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

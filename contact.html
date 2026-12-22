@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สาขาและติดต่อ | คลินิกใกล้แพทย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<!-- ================= HEADER ================= -->
+<header class="hero">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/figma/logo-header.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic – หน้าแรก"></a>
+    <a class="btn-book" href="contact.html">นัดหมายออนไลน์</a>
+    <button class="burger" type="button" aria-label="เมนู" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html">บริการ</a>
+        <a href="doctors.html">ทีมแพทย์</a>
+        <a href="schedule.html">ตารางแพทย์</a>
+        <a href="contact.html" aria-current="page">สาขาและติดต่อ</a>
+    </nav>
+    <p class="hero-logo"><img src="images/figma/logo-hero.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic"></p>
+    <div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="map-sec">
+  <div class="in"><h1>แผนที่</h1></div>
+  <nav class="mtabs" aria-label="เลือกสาขา"><a href="contact.html#branch=manhattan" data-key="branch" data-val="manhattan" aria-current="true"><span>สาขาแมนฮัตตัน</span></a><a href="contact.html#branch=khlongluang" data-key="branch" data-val="khlongluang"><span>สาขาคลองหลวง</span></a></nav>
+  <div class="map"><div class="in">
+    <iframe data-show="branch=manhattan" title="แผนที่สาขาแมนฮัตตัน" src="https://maps.google.com/maps?cid=9410854418562871180&amp;hl=th&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <iframe data-show="branch=khlongluang" title="แผนที่สาขาคลองหลวง" src="https://maps.google.com/maps?cid=8484687716725127157&amp;hl=th&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen hidden></iframe>
+  </div></div>
+  <div class="map-info in" data-show="branch=manhattan">
+    <p class="map-addr">55/49-50 ซอยเทพกุญชร 42 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</p>
+    <a class="map-link" href="https://maps.app.goo.gl/qHrwVt1JUHL5Kim67" target="_blank" rel="noopener">เปิดเส้นทางใน Google Maps</a>
+    <div class="cta-btns"><a class="btn btn-line " href="https://line.me/R/ti/p/@klaipatclinic" target="_blank" rel="noopener"><img src="images/figma/chat.svg" alt="">สอบถามและนัดหมายผ่าน LINE</a><a class="btn btn-call dark" href="tel:029086201"><img src="images/figma/phone.svg" alt="">โทรสอบถามคลินิก</a></div>
+  </div>
+  <div class="map-info in" data-show="branch=khlongluang" hidden>
+    <p class="map-addr">105/12 ถ.บางขันธ์-หนองเสือ หมู่ 7 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</p>
+    <a class="map-link" href="https://www.google.com/maps?cid=8484687716725127157" target="_blank" rel="noopener">เปิดเส้นทางใน Google Maps</a>
+    <div class="cta-btns"><a class="btn btn-line " href="https://line.me/R/ti/p/@klaipatclinic" target="_blank" rel="noopener"><img src="images/figma/chat.svg" alt="">สอบถามและนัดหมายผ่าน LINE</a><a class="btn btn-call dark" href="tel:025164261"><img src="images/figma/phone.svg" alt="">โทรสอบถามคลินิก</a></div>
+  </div>
+</section>
+
+<!-- ================= สาขา และการติดต่อ ================= -->
+<section class="branches">
+  <div class="in">
+    <h2>สาขา และการติดต่อ</h2>
+    <div class="branch-cols">
+      <div class="branch">
+        <h3>สาขาแมนฮัตตัน</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>55/49-50 ซอยเทพกุญชร 42 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>จันทร์–เสาร์ 17:00–20:00 น. · อาทิตย์ 09:00–12:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:029086201">02-908-6201</a></p>
+      </div>
+      <div class="branch">
+        <h3>สาขาคลองหลวง</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>105/12 ถ.บางขันธ์-หนองเสือ หมู่ 7 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>ทุกวัน 17:00–20:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:025164261">02-516-4261</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= CTA + FOOTER ================= -->
+<footer class="cta cta-plain">
+  <div class="in">
+    <h2>มีเรื่องสุขภาพที่อยากปรึกษา?</h2>
+    <p class="cta-sub">ไม่แน่ใจว่าควรเริ่มต้นอย่างไร สามารถสอบถามข้อมูลบริการและ<br>นัดหมายกับเจ้าหน้าที่ของเราได้</p>
+    <p class="cta-tag">ใกล้แพทย์ เหมือนมีแพทย์อยู่ใกล้คุณ</p>
+    <div class="foot">
+      <div><p class="foot-name">คลินิกเวชกรรมใกล้แพทย์ (Klaipat Clinic)</p><p class="foot-line">LINE: @klaipatclinic Facebook: คลินิกใกล้แพทย์ · โทร 099-198-9541</p></div>
+      <div class="foot-note"><p>ข้อมูลบนเว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำบริการและให้ความรู้ด้านสุขภาพทั่วไป ไม่สามารถใช้แทนการตรวจวินิจฉัยหรือคำแนะนำทางการแพทย์เฉพาะบุคคลได้</p><p>© 2569 คลินิกเวชกรรมใกล้แพทย์</p></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

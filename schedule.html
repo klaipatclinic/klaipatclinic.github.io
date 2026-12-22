@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ตารางแพทย์ | คลินิกใกล้แพทย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body data-page="schedule">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<!-- ================= HEADER ================= -->
+<header class="hero">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/figma/logo-header.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic – หน้าแรก"></a>
+    <a class="btn-book" href="contact.html">นัดหมายออนไลน์</a>
+    <button class="burger" type="button" aria-label="เมนู" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html">บริการ</a>
+        <a href="doctors.html">ทีมแพทย์</a>
+        <a href="schedule.html" aria-current="page">ตารางแพทย์</a>
+        <a href="contact.html">สาขาและติดต่อ</a>
+    </nav>
+    <p class="hero-logo"><img src="images/figma/logo-hero.svg" alt="คลินิกใกล้แพทย์ Klaipat Clinic"></p>
+    <div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="sched-top"><div class="in">
+    <h1>ตารางแพทย์</h1>
+    <div class="days">
+      <button class="arrow" type="button" data-step="-1" aria-label="วันก่อนหน้า"><svg viewBox="0 0 6 10" aria-hidden="true"><path d="M5 1 1 5l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <a class="day" href="schedule.html#day=mon" data-key="day" data-val="mon" aria-current="true"><small>วันนี้</small><b>จันทร์</b><em>7 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=tue" data-key="day" data-val="tue"><b>อังคาร</b><em>8 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=wed" data-key="day" data-val="wed"><b>พุธ</b><em>9 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=thu" data-key="day" data-val="thu"><b>พฤหัสบดี</b><em>10 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=fri" data-key="day" data-val="fri"><b>ศุกร์</b><em>11 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=sat" data-key="day" data-val="sat"><b>เสาร์</b><em>12 ธ.ค</em></a>
+      <a class="day" href="schedule.html#day=sun" data-key="day" data-val="sun"><b>อาทิตย์</b><em>13 ธ.ค</em></a>
+      <button class="arrow" type="button" data-step="1" aria-label="วันถัดไป"><svg viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+</div></section>
+<section class="sched"><div class="in">
+    <nav class="btabs" aria-label="เลือกสาขา"><a href="schedule.html#branch=all" data-key="branch" data-val="all" aria-current=true>ทุกสาขา</a><a href="schedule.html#branch=manhattan" data-key="branch" data-val="manhattan">สาขาแมนฮัตตัน</a><a href="schedule.html#branch=khlongluang" data-key="branch" data-val="khlongluang">สาขาคลองหลวง</a></nav>
+    <div class="panel" aria-live="polite">
+      <div class="slots" data-show="branch=all">
+        <div class="slot"><h3>สาขาคลองหลวง</h3>
+          <img src="images/figma/doc-krit-card.jpg" alt="">
+          <p class="slot-name"><b>อ.นพ.คริษฐ์ จายะสกุล</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span></p><p class="slot-time">17.00 - 20.00 น.</p>
+          <p class="slot-btns"><a class="pill" href="contact.html#branch=khlongluang">สอบถามนัดหมาย</a><a class="pill pill-o" href="tel:025164261">โทร : 02-516-4261</a></p>
+        </div>
+        <div class="slot"><h3>สาขาแมนฮัตตัน</h3>
+          <img src="images/figma/doc-atiwut-card.jpg" alt="">
+          <p class="slot-name"><b>รศ.ดร.นพ.อติวุทธ กมุทมาศ</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span></p><p class="slot-time">17.00 - 20.00 น.</p>
+          <p class="slot-btns"><a class="pill" href="contact.html#branch=manhattan">สอบถามนัดหมาย</a><a class="pill pill-o" href="tel:029086201">โทร : 02-908-6201</a></p>
+        </div>
+      </div>
+      <div class="slots one" data-show="branch=manhattan" hidden>
+        <div class="slot">
+          <img src="images/figma/doc-krit-card.jpg" alt="">
+          <p class="slot-name"><b>อ.นพ.คริษฐ์ จายะสกุล</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span></p><p class="slot-time">17.00 - 20.00 น.</p>
+          <p class="slot-btns"><a class="pill" href="contact.html#branch=manhattan">สอบถามนัดหมาย</a><a class="pill pill-o" href="tel:029086201">โทร : 02-908-6201</a></p>
+        </div>
+      </div>
+      <div class="slots one" data-show="branch=khlongluang" hidden>
+        <div class="slot">
+          <img src="images/figma/doc-krit-card.jpg" alt="">
+          <p class="slot-name"><b>อ.นพ.คริษฐ์ จายะสกุล</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span></p><p class="slot-time">17.00 - 20.00 น.</p>
+          <p class="slot-btns"><a class="pill" href="contact.html#branch=khlongluang">สอบถามนัดหมาย</a><a class="pill pill-o" href="tel:025164261">โทร : 02-516-4261</a></p>
+        </div>
+      </div>
+    </div>
+</div></section>
+
+<!-- ================= ทีมแพทย์ ================= -->
+<section class="team team-live">
+  <div class="in">
+    <div class="team-head">
+      <p class="team-en">Our Medical Team</p>
+      <h2>ทีมแพทย์ของเรา</h2>
+      <p class="team-sub">พร้อมรับฟัง ให้คำปรึกษา และร่วม<br>ดูแลสุขภาพของคุณ</p>
+      <a class="btn-navy" href="doctors.html">พบกับแพทย์ทั้งหมด</a>
+    </div>
+    <div class="team-cards">
+      <a class="tcard" href="schedule.html#doctor=atiwut" data-key="doctor" data-val="atiwut" aria-current="true" draggable="false">
+        <img src="images/figma/doc-atiwut-card.jpg" alt="" draggable="false"><b>รศ.ดร.นพ.อติวุทธ กมุทมาศ</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span>
+      </a>
+      <a class="tcard" href="schedule.html#doctor=krit" data-key="doctor" data-val="krit" draggable="false">
+        <img src="images/figma/doc-krit-card.jpg" alt="" draggable="false"><b>อ.นพ.คริษฐ์ จายะสกุล</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span>
+      </a>
+      <a class="tcard" href="schedule.html#doctor=amornthit" data-key="doctor" data-val="amornthit" draggable="false">
+        <img src="images/figma/doc-amornthit-card.jpg" alt="" draggable="false"><b>แพทย์ อมรธิษณ์ ชัยมงคลพิภพ</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span>
+      </a>
+      <a class="tcard" href="schedule.html#doctor=pattharaphum" data-key="doctor" data-val="pattharaphum" draggable="false">
+        <img src="images/figma/doc-pattharaphum-card.jpg" alt="" draggable="false"><b>นพ.ภัทรภูมิ ภาณุทัต</b><span>สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="featured featured-sched" aria-live="polite">
+  <article class="in feat" data-show="doctor=atiwut">
+    <img class="feat-photo" src="images/figma/doc-atiwut.jpg" alt="รศ.ดร.นพ.อติวุทธ กมุทมาศ">
+    <div><h2>รศ.ดร.นพ.อติวุทธ กมุทมาศ</h2><p class="feat-spec">สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</p><ul class="feat-rows"><li><span>สาขาแมนฮัตตัน</span>8 - 9 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>พฤหัสบดี 10 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>เสาร์ 12 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาแมนฮัตตัน</span>อาทิตย์ 13 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>จันทร์ 14 ธ.ค เวลา 17.00 - 20.00 น.</li></ul></div>
+  </article>
+  <article class="in feat" data-show="doctor=krit" hidden>
+    <img class="feat-photo" src="images/figma/doc-krit.jpg" alt="อ.นพ.คริษฐ์ จายะสกุล">
+    <div><h2>อ.นพ.คริษฐ์ จายะสกุล</h2><p class="feat-spec">สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</p><ul class="feat-rows"><li><span>สาขาแมนฮัตตัน</span>8 - 9 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>พฤหัสบดี 10 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>เสาร์ 12 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาแมนฮัตตัน</span>อาทิตย์ 13 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>จันทร์ 14 ธ.ค เวลา 17.00 - 20.00 น.</li></ul></div>
+  </article>
+  <article class="in feat" data-show="doctor=amornthit" hidden>
+    <img class="feat-photo" src="images/figma/doc-amornthit.jpg" alt="แพทย์ อมรธิษณ์ ชัยมงคลพิภพ">
+    <div><h2>แพทย์ อมรธิษณ์ ชัยมงคลพิภพ</h2><p class="feat-spec">สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</p><ul class="feat-rows"><li><span>สาขาแมนฮัตตัน</span>8 - 9 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>พฤหัสบดี 10 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>เสาร์ 12 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาแมนฮัตตัน</span>อาทิตย์ 13 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>จันทร์ 14 ธ.ค เวลา 17.00 - 20.00 น.</li></ul></div>
+  </article>
+  <article class="in feat" data-show="doctor=pattharaphum" hidden>
+    <img class="feat-photo" src="images/figma/doc-pattharaphum.jpg" alt="นพ.ภัทรภูมิ ภาณุทัต">
+    <div><h2>นพ.ภัทรภูมิ ภาณุทัต</h2><p class="feat-spec">สูตินรีแพทย์<br>แพทย์เวชศาสตร์ทางเพศ</p><ul class="feat-rows"><li><span>สาขาแมนฮัตตัน</span>8 - 9 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>พฤหัสบดี 10 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>เสาร์ 12 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาแมนฮัตตัน</span>อาทิตย์ 13 ธ.ค เวลา 17.00 - 20.00 น.</li><li><span>สาขาคลองหลวง</span>จันทร์ 14 ธ.ค เวลา 17.00 - 20.00 น.</li></ul></div>
+  </article>
+  <div class="feat-btn"><a class="btn btn-line" href="contact.html"><img src="images/figma/chat.svg" alt="">สอบถามและนัดหมายเพิ่มเติม</a></div>
+</section>
+
+<!-- ================= สาขา และการติดต่อ ================= -->
+<section class="branches">
+  <div class="in">
+    <h2>สาขา และการติดต่อ</h2>
+    <div class="branch-cols">
+      <div class="branch">
+        <h3>สาขาแมนฮัตตัน</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>55/49-50 ซอยเทพกุญชร 42 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>จันทร์–เสาร์ 17:00–20:00 น. · อาทิตย์ 09:00–12:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:029086201">02-908-6201</a></p>
+      </div>
+      <div class="branch">
+        <h3>สาขาคลองหลวง</h3>
+        <p><img src="images/figma/pin.svg" alt="ที่อยู่"><span>105/12 ถ.บางขันธ์-หนองเสือ หมู่ 7 ตำบลคลองหนึ่ง อำเภอคลองหลวง<br>จังหวัดปทุมธานี 12120</span></p>
+        <p><img src="images/figma/clock.svg" alt="เวลาทำการ"><span>ทุกวัน 17:00–20:00 น.</span></p>
+        <p><img src="images/figma/phone.svg" alt="โทรศัพท์"><a href="tel:025164261">02-516-4261</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= CTA + FOOTER ================= -->
+<footer class="cta">
+  <div class="in">
+    <h2>มีเรื่องสุขภาพที่อยากปรึกษา?</h2>
+    <p class="cta-sub">ไม่แน่ใจว่าควรเริ่มต้นอย่างไร สามารถสอบถามข้อมูลบริการและ<br>นัดหมายกับเจ้าหน้าที่ของเราได้</p>
+    <p class="cta-tag">ใกล้แพทย์ เหมือนมีแพทย์อยู่ใกล้คุณ</p>
+    <div class="cta-btns">
+      <a class="btn btn-line " href="contact.html"><img src="images/figma/chat.svg" alt="">สอบถามและนัดหมายผ่าน LINE</a>
+      <a class="btn btn-call" href="contact.html"><img src="images/figma/phonew.svg" alt="">โทรสอบถามคลินิก</a>
+    </div>
+    <div class="foot">
+      <div><p class="foot-name">คลินิกเวชกรรมใกล้แพทย์ (Klaipat Clinic)</p><p class="foot-line">LINE: @klaipatclinic Facebook: คลินิกใกล้แพทย์ · โทร 099-198-9541</p></div>
+      <div class="foot-note"><p>ข้อมูลบนเว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำบริการและให้ความรู้ด้านสุขภาพทั่วไป ไม่สามารถใช้แทนการตรวจวินิจฉัยหรือคำแนะนำทางการแพทย์เฉพาะบุคคลได้</p><p>© 2569 คลินิกเวชกรรมใกล้แพทย์</p></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
